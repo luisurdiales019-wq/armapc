@@ -110,3 +110,19 @@ test('a store still downloading is not crawled again; its late result is used on
   assert.deepEqual((await catalog.listings()).map((l) => l.id), ['A-1', 'B-1']);
   assert.deepEqual(catalog.unavailableStores(), []);
 });
+
+test('a late download keeps the time it actually finished, not the time it was used', { timeout: 5000 }, async () => {
+  const c = clock();
+  let release: (rows: Listing[]) => void = () => {};
+  let fail = false;
+  const a = store('A', async () => [L('A-1', 'A')]);
+  const b = store('B', () => (fail ? Promise.reject(new Error('down')) : new Promise<Listing[]>((resolve) => { release = resolve; })));
+  const catalog = new Catalog([a.adapter, b.adapter], 50000, { now: c.now, storeTimeoutMs: 30, staleStoreMaxMs: 150000 });
+  await catalog.listings();                       // B misses the deadline
+  c.t = 1000; release([L('B-1', 'B')]); await new Promise((r) => setTimeout(r, 10));   // B finishes at t=1000
+  c.t = 120000; await catalog.listings(); await catalog.idle();                        // its result is used at t=120000
+  assert.deepEqual(catalog.unavailableStores(), []);
+  fail = true;
+  c.t = 200000; await catalog.listings(); await catalog.idle();                        // B fails; its data is 199 s old, past the 150 s limit
+  assert.deepEqual(catalog.unavailableStores(), ['B']);
+});

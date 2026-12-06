@@ -11,6 +11,7 @@ export interface CatalogOptions {
   now?: () => number;
 }
 type StoreEntry = { listings: Listing[]; fetchedAt: number };
+type Fetched = { rows: Listing[]; at: number };
 type Snapshot = { listings: Listing[]; unavailable: string[]; expiresAt: number };
 
 const unavailable = () => new ApiError(502, 'CATALOG_UNAVAILABLE', 'No se pudo consultar el catálogo; no se sustituyó por precios demo.');
@@ -62,13 +63,13 @@ export class Catalog {
 
   private load(): Promise<Snapshot> {
     if (this.loading) return this.loading;
-    this.loading = Promise.allSettled(this.adapters.map(async a => { const rows = await this.withDeadline(a); validate(rows); return rows; }))
+    this.loading = Promise.allSettled(this.adapters.map(async a => { const fetched = await this.withDeadline(a); validate(fetched.rows); return fetched; }))
       .then(results => {
         const now = this.now();
         let anyFailed = false;
         results.forEach((result, i) => {
           const id = this.adapters[i].id;
-          if (result.status === 'fulfilled') { this.stores.set(id, { listings: result.value, fetchedAt: now }); return; }
+          if (result.status === 'fulfilled') { this.stores.set(id, { listings: result.value.rows, fetchedAt: result.value.at }); return; }
           anyFailed = true;
           const kept = this.stores.get(id);
           if (kept && now - kept.fetchedAt > this.staleStoreMaxMs) this.stores.delete(id);
@@ -88,18 +89,19 @@ export class Catalog {
     return this.loading;
   }
 
-  /** Downloads still running, one per store at most. */
-  private crawls = new Map<string, Promise<Listing[]>>();
+  /** Downloads still running, one per store at most. Each resolves with the time it really finished. */
+  private crawls = new Map<string, Promise<Fetched>>();
 
   /**
    * A slow store must not hold back the others: this load stops waiting for it at the deadline.
    * Its download keeps running, so a later refresh waits on that same download instead of starting
    * another one: a store that is slow never gets crawled twice at once.
    */
-  private withDeadline(adapter: StoreAdapter): Promise<Listing[]> {
+  private withDeadline(adapter: StoreAdapter): Promise<Fetched> {
     let crawl = this.crawls.get(adapter.id);
     if (!crawl) {
-      crawl = adapter.catalog();
+      // A late result is used by a later refresh: its age must count from when it finished, not from then.
+      crawl = adapter.catalog().then((rows) => ({ rows, at: this.now() }));
       this.crawls.set(adapter.id, crawl);
       // A failed download is forgotten at once; a finished one stays until a load has used its result.
       crawl.catch(() => { if (this.crawls.get(adapter.id) === crawl) this.crawls.delete(adapter.id); });
@@ -108,7 +110,7 @@ export class Catalog {
     let timer: ReturnType<typeof setTimeout> | undefined;
     const deadline = new Promise<never>((_, reject) => { timer = setTimeout(() => reject(new Error(`${adapter.id}: tiempo agotado`)), this.storeTimeoutMs); });
     return Promise.race([current, deadline])
-      .then((rows) => { if (this.crawls.get(adapter.id) === current) this.crawls.delete(adapter.id); return rows; })
+      .then((fetched) => { if (this.crawls.get(adapter.id) === current) this.crawls.delete(adapter.id); return fetched; })
       .finally(() => clearTimeout(timer));
   }
 
