@@ -92,3 +92,21 @@ test('a store that never answers counts as failed after storeTimeoutMs', { timeo
   assert.deepEqual((await catalog.listings()).map(l => l.id), ['A-1']);
   assert.deepEqual(catalog.unavailableStores(), ['B']);
 });
+
+test('a store still downloading is not crawled again; its late result is used on the next refresh', { timeout: 5000 }, async () => {
+  const c = clock();
+  let release: (rows: Listing[]) => void = () => {};
+  const a = store('A', async () => [L('A-1', 'A')]);
+  const b = store('B', () => new Promise<Listing[]>((resolve) => { release = resolve; }));
+  const catalog = new Catalog([a.adapter, b.adapter], 300000, { now: c.now, storeTimeoutMs: 30 });
+  await catalog.listings();
+  assert.deepEqual(catalog.unavailableStores(), ['B']);
+  c.t = 60001; await catalog.listings(); await catalog.idle();
+  assert.equal(b.calls, 1);
+  release([L('B-1', 'B')]);
+  await new Promise((r) => setTimeout(r, 10));
+  c.t = 120002; await catalog.listings(); await catalog.idle();
+  assert.equal(b.calls, 1);
+  assert.deepEqual((await catalog.listings()).map((l) => l.id), ['A-1', 'B-1']);
+  assert.deepEqual(catalog.unavailableStores(), []);
+});

@@ -88,11 +88,28 @@ export class Catalog {
     return this.loading;
   }
 
-  /** A slow store must not hold back the others: its download is abandoned at the deadline. */
+  /** Downloads still running, one per store at most. */
+  private crawls = new Map<string, Promise<Listing[]>>();
+
+  /**
+   * A slow store must not hold back the others: this load stops waiting for it at the deadline.
+   * Its download keeps running, so a later refresh waits on that same download instead of starting
+   * another one: a store that is slow never gets crawled twice at once.
+   */
   private withDeadline(adapter: StoreAdapter): Promise<Listing[]> {
+    let crawl = this.crawls.get(adapter.id);
+    if (!crawl) {
+      crawl = adapter.catalog();
+      this.crawls.set(adapter.id, crawl);
+      // A failed download is forgotten at once; a finished one stays until a load has used its result.
+      crawl.catch(() => { if (this.crawls.get(adapter.id) === crawl) this.crawls.delete(adapter.id); });
+    }
+    const current = crawl;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const deadline = new Promise<never>((_, reject) => { timer = setTimeout(() => reject(new Error(`${adapter.id}: tiempo agotado`)), this.storeTimeoutMs); });
-    return Promise.race([adapter.catalog(), deadline]).finally(() => clearTimeout(timer));
+    return Promise.race([current, deadline])
+      .then((rows) => { if (this.crawls.get(adapter.id) === current) this.crawls.delete(adapter.id); return rows; })
+      .finally(() => clearTimeout(timer));
   }
 
   async groups(resolver?: PairResolver) { const listings = await this.listings(); return resolver ? groupWithResolver(listings, resolver) : groupProducts(listings); }
