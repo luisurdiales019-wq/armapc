@@ -1,0 +1,25 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api-live",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:MODE='live'; $env:PORT='3002'; npm.cmd run dev"],
+      "port": 3002,
+      "autoPort": false
+    },
+    {
+      "name": "web-live",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:VITE_API_MODE='live'; $env:ARMAPC_BACKEND_URL='http://127.0.0.1:3002'; npm.cmd --prefix web run dev"],
+      "port": 5173
+    },
+    {
+      "name": "mockups",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5180", "--bind", "127.0.0.1"],
+      "port": 5180,
+      "url": "http://127.0.0.1:5180"
+    }
+  ]
+}

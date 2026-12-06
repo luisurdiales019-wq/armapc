@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+# Local copy of the AdaptionLabs dataset (account data; regenerate with npm run adaption:sync).
+data/adaption/
+*.tsbuildinfo
+# Demo video and its narration: published elsewhere, and the audio is a personal recording.
+docs/video/
+# Local tool state.
+.superpowers/

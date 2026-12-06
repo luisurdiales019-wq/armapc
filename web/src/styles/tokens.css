@@ -1,0 +1,162 @@
+/*
+ * ArmaPC design tokens. Three layers: primitive → semantic → component.
+ * Components use semantic or component tokens only, never primitives or raw hex.
+ * Palette: printed circuit board (solder-mask green, silkscreen paper, gold contacts).
+ */
+:root {
+  /* ── Primitives ─────────────────────────────────────────── */
+  --green-950: #0a2e22;
+  --green-800: #0f4a35;
+  --green-700: #12573f;
+  --green-600: #1a6b4f;
+  --green-100: #dcefe4;
+  --green-50: #eef6f1;
+  --paper-100: #f4f6f3;
+  --paper-0: #ffffff;
+  --ink-900: #14201a;
+  --ink-600: #47544d;
+  --ink-300: #c9d3cd;
+  --ink-200: #dde3df;
+  --gold-700: #8a560f;
+  --gold-400: #c98a2b;
+  --gold-300: #d99a38;
+  --gold-100: #f8ebd3;
+  --red-700: #a3231a;
+  --red-100: #fbe4e1;
+  --amber-800: #774600;
+  --amber-100: #fcefd2;
+  --blue-700: #264a99;
+  --blue-100: #e3eaf8;
+  --slate-700: #3b4853;
+  --slate-100: #e9edf0;
+
+  /* ── Semantic: color ───────────────────────────────────── */
+  --color-bg: var(--paper-100);
+  --color-surface: var(--paper-0);
+  --color-surface-sunken: var(--green-50);
+  --color-text: var(--ink-900);
+  --color-text-muted: var(--ink-600);
+  --color-border: var(--ink-200);
+  --color-border-strong: var(--ink-300);
+  --color-brand: var(--green-700);
+  --color-brand-strong: var(--green-800);
+  --color-brand-deep: var(--green-950);
+  --color-on-brand: var(--paper-0);
+  --color-contact: var(--gold-400);
+  --color-link: var(--green-700);
+  --color-focus: var(--blue-700);
+
+  /* Status tones: each pair is AA (≥ 4.5:1) as text on its own background. */
+  --tone-ok-bg: var(--green-100);
+  --tone-ok-fg: var(--green-800);
+  --tone-bad-bg: var(--red-100);
+  --tone-bad-fg: var(--red-700);
+  --tone-warn-bg: var(--amber-100);
+  --tone-warn-fg: var(--amber-800);
+  --tone-neutral-bg: var(--slate-100);
+  --tone-neutral-fg: var(--slate-700);
+  --tone-info-bg: var(--blue-100);
+  --tone-info-fg: var(--blue-700);
+  --tone-sim-bg: var(--gold-100);
+  --tone-sim-fg: var(--gold-700);
+  --tone-best-bg: var(--gold-100);
+  --tone-best-fg: var(--gold-700);
+
+  /* ── Semantic: type ────────────────────────────────────── */
+  --font-display: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-stretch-display: 112%;
+  /* Modular scale 1.2, base 16 px. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --leading-tight: 1.2;
+  --leading-body: 1.5;
+  --weight-regular: 400;
+  --weight-bold: 700;
+  --weight-display: 680;
+
+  /* ── Semantic: space (4 px grid) ───────────────────────── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* ── Semantic: shape and depth ─────────────────────────── */
+  /* Radius follows hierarchy: labels are etched (small), containers are boards. */
+  --radius-label: 3px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --shadow-card: 0 1px 0 var(--color-border-strong);
+  --shadow-panel: 0 2px 0 var(--color-brand-deep);
+
+  /* ── Semantic: interaction ─────────────────────────────── */
+  --focus-ring: 3px solid var(--color-focus);
+  --focus-offset: 2px;
+  --target-min: 44px;
+
+  /* ── Semantic: layout ──────────────────────────────────── */
+  --layout-max: 76rem;
+  --sticky-bar-clearance: 5rem;
+  /* Breakpoints (literal in media queries; CSS cannot read variables there): 40rem, 60rem. */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* ── Component tokens ──────────────────────────────────── */
+  --button-primary-bg: var(--color-brand);
+  --button-primary-bg-hover: var(--color-brand-strong);
+  --button-primary-fg: var(--color-on-brand);
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-fg: var(--color-brand);
+  --button-secondary-border: var(--color-brand);
+  --input-bg: var(--color-surface);
+  --input-border: var(--ink-600);
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --panel-bg: var(--color-surface);
+  --panel-header-bg: var(--color-brand);
+  --panel-header-fg: var(--color-on-brand);
+  --dimm-body: var(--color-brand);
+  --dimm-chip: var(--color-brand-deep);
+  --dimm-contact: var(--color-contact);
+  --dimm-width: 18px;
+  --dimm-height: 64px;
+  --owned-category-width: 11rem;
+  --loading-bar-width: 4rem;
+
+  /* The board: hero with traces and gold contact pads. */
+  --board-bg: var(--color-brand-strong);
+  --board-fg: var(--color-on-brand);
+  --board-fg-muted: var(--green-100);
+  --board-trace: var(--green-600);
+  --board-pad: var(--color-contact);
+  --board-chip-bg: rgba(10, 46, 34, 0.55);
+  --board-chip-border: #3d8a6b;
+  --cta-bg: var(--gold-400);
+  --cta-bg-hover: var(--gold-300);
+  --cta-fg: var(--ink-900);
+  /* Price ladder: one trace per store, the cheapest ends on gold. */
+  --ladder-trace: var(--color-border-strong);
+  --ladder-trace-best: var(--green-600);
+  --ladder-pad: var(--ink-600);
+  --ladder-pad-best: var(--gold-400);
+  --photo-bg: var(--color-surface-sunken);
+  --photo-size: 8rem;
+  --photo-size-small: 4.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+  }
+}

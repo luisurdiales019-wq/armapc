@@ -1,0 +1,13 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { createService } from '../src/app.js';
+const service=createService('live');
+const result=await service.search('32 GB RAM','Machala',[{category:'motherboard',description:'B760M DDR4'}]);
+if(!result.products.length) throw new Error('No 32GB RAM results from live catalog');
+if(result.products.some(p=>p.offers.some(o=>o.simulated)))throw new Error('Unexpected simulated offer');
+const compare=await service.compare([result.products[0].id],'Machala');
+const offers=result.products.flatMap(p=>p.offers);
+const offersByStore=Object.fromEntries(service.catalog.adapters.map(a=>[a.id,offers.filter(o=>o.store===a.id).length]));
+const multiStoreProducts=result.products.filter(p=>new Set(p.offers.map(o=>o.store)).size>1).length;
+const report={checkedAt:new Date().toISOString(),mode:result.mode,stores:service.catalog.adapters.map(a=>a.id),unavailableStores:service.catalog.unavailableStores(),warnings:result.warnings,offersByStore,multiStoreProducts,ram32Products:result.products.length,offers:result.products.flatMap(p=>p.offers.map(o=>({productId:p.id,mpn:p.mpn,...o}))),purchasableOptions:compare.options.length,pendingOptions:compare.pendingOptions.length};
+await mkdir(new URL('../examples/',import.meta.url),{recursive:true});await writeFile(new URL('../examples/live-check.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({mode:report.mode,stores:report.stores,unavailableStores:report.unavailableStores,offersByStore,multiStoreProducts,ram32Products:report.ram32Products,checkedAt:report.checkedAt},null,2));

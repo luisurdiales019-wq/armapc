@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-05T17:14:53.443Z",
+  "mode": "live",
+  "stores": [
+    "compugamer",
+    "computron",
+    "tecnobytes",
+    "novicompu"
+  ],
+  "unavailableStores": [],
+  "warnings": [],
+  "offersByStore": {
+    "compugamer": 6,
+    "computron": 0,
+    "tecnobytes": 0,
+    "novicompu": 0
+  },
+  "multiStoreProducts": 0,
+  "ram32Products": 6,
+  "offers": [
+    {
+      "productId": "product-9a4fa9c728d95654d2c7",
+      "mpn": "KF556C36BBE-32",
+      "id": "compugamer-34",
+      "store": "compugamer",
+      "priceUsd": 260,
+      "shippingUsd": null,
+      "inStock": true,
+      "checkedAt": "2026-12-05T17:14:04.693Z",
+      "url": "https://www.compugamer.com.ec/producto/memoria-ram-kingston-fury-beast-ddr5-5600mhz-32gb-cl36-xmp-expo-kf556c36bbe-32/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=3",
+      "simulated": false
+    },
+    {
+      "productId": "product-b610ad15df94405ac686",
+      "mpn": null,
+      "id": "compugamer-344",
+      "store": "compugamer",
+      "priceUsd": 111,
+      "shippingUsd": null,
+      "inStock": false,
+      "checkedAt": "2026-12-05T17:14:03.962Z",
+      "url": "https://www.compugamer.com.ec/producto/ram-laptop-lexar-32gb-ddr4-3200mhz/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=2",
+      "simulated": false
+    },
+    {
+      "productId": "product-beb5a25ccede74b08b52",
+      "mpn": "AD5U480032G-S",
+      "id": "compugamer-49",
+      "store": "compugamer",
+      "priceUsd": 490,
+      "shippingUsd": null,
+      "inStock": true,
+      "checkedAt": "2026-12-05T17:14:04.693Z",
+      "url": "https://www.compugamer.com.ec/producto/memoria-ram-adata-32gb-ad5u480032g-s-ddr5-4800mhz-1x32gb/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=3",
+      "simulated": false
+    },
+    {
+      "productId": "product-39f49a6a0eb891935d8f",
+      "mpn": null,
+      "id": "compugamer-52",
+      "store": "compugamer",
+      "priceUsd": 489,
+      "shippingUsd": null,
+      "inStock": false,
+      "checkedAt": "2026-12-05T17:14:04.693Z",
+      "url": "https://www.compugamer.com.ec/producto/memoria-ram-corsair-vengeance-32gb-ddr5-5600mhz-1x32gb/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=3",
+      "simulated": false
+    },
+    {
+      "productId": "product-14117a135186487c0bf2",
+      "mpn": null,
+      "id": "compugamer-68",
+      "store": "compugamer",
+      "priceUsd": 169,
+      "shippingUsd": null,
+      "inStock": false,
+      "checkedAt": "2026-12-05T17:14:04.693Z",
+      "url": "https://www.compugamer.com.ec/producto/memoria-ram-corsair-vengeance-32gb-ddr5-5200mhz-1x32gb/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=3",
+      "simulated": false
+    },
+    {
+      "productId": "product-f8914301ad32b7d3eb81",
+      "mpn": null,
+      "id": "compugamer-97",
+      "store": "compugamer",
+      "priceUsd": 290,
+      "shippingUsd": null,
+      "inStock": true,
+      "checkedAt": "2026-12-05T17:14:04.693Z",
+      "url": "https://www.compugamer.com.ec/producto/memoria-ram-kingston-valueram-32gb-ddr5-6400mhz-cl52-cudimm-kvr64a52bd8-32-para-pc/",
+      "source": "https://www.compugamer.com.ec/wp-json/wc/store/v1/products?per_page=100&page=3",
+      "simulated": false
+    }
+  ],
+  "purchasableOptions": 0,
+  "pendingOptions": 1
+}

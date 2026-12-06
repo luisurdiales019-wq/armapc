@@ -1,0 +1,99 @@
+{
+  "mode": "demo",
+  "options": [
+    {
+      "offerIds": [
+        "demo-kit-a",
+        "demo-gpu-a"
+      ],
+      "subtotalUsd": 365,
+      "shippingUsd": 12,
+      "totalUsd": 377,
+      "shippingComplete": true,
+      "stockComplete": true,
+      "status": "purchasable",
+      "pendingReasons": []
+    }
+  ],
+  "pendingOptions": [
+    {
+      "offerIds": [
+        "demo-kit-a",
+        "demo-gpu-b"
+      ],
+      "subtotalUsd": 372,
+      "shippingUsd": null,
+      "totalUsd": null,
+      "shippingComplete": false,
+      "stockComplete": true,
+      "status": "pending",
+      "pendingReasons": [
+        "shipping"
+      ]
+    },
+    {
+      "offerIds": [
+        "demo-kit-a",
+        "demo-gpu-c"
+      ],
+      "subtotalUsd": 355,
+      "shippingUsd": null,
+      "totalUsd": null,
+      "shippingComplete": false,
+      "stockComplete": false,
+      "status": "pending",
+      "pendingReasons": [
+        "stock",
+        "shipping"
+      ]
+    },
+    {
+      "offerIds": [
+        "demo-kit-b",
+        "demo-gpu-a"
+      ],
+      "subtotalUsd": 360,
+      "shippingUsd": null,
+      "totalUsd": null,
+      "shippingComplete": false,
+      "stockComplete": true,
+      "status": "pending",
+      "pendingReasons": [
+        "shipping"
+      ]
+    },
+    {
+      "offerIds": [
+        "demo-kit-b",
+        "demo-gpu-b"
+      ],
+      "subtotalUsd": 367,
+      "shippingUsd": null,
+      "totalUsd": null,
+      "shippingComplete": false,
+      "stockComplete": true,
+      "status": "pending",
+      "pendingReasons": [
+        "shipping"
+      ]
+    },
+    {
+      "offerIds": [
+        "demo-kit-b",
+        "demo-gpu-c"
+      ],
+      "subtotalUsd": 350,
+      "shippingUsd": null,
+      "totalUsd": null,
+      "shippingComplete": false,
+      "stockComplete": false,
+      "status": "pending",
+      "pendingReasons": [
+        "stock",
+        "shipping"
+      ]
+    }
+  ],
+  "warnings": [],
+  "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+}

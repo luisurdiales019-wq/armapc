@@ -1,0 +1,234 @@
+{
+  "mode": "demo",
+  "products": [
+    {
+      "id": "product-71960d978548b141115b",
+      "name": "RAM 32 GB DDR5 2 × 16 GB [SIMULADO]",
+      "category": "ram",
+      "mpn": "DEMO-D5-2X16",
+      "manufacturer": "ArmaPC Demo",
+      "attributes": {
+        "memoryType": "DDR5",
+        "capacityGb": 32,
+        "moduleCount": 2,
+        "moduleGb": 16,
+        "speedMts": 5600,
+        "latency": 36,
+        "formFactor": "UDIMM",
+        "ecc": false,
+        "buffered": false,
+        "voltage": 1.25,
+        "color": "black",
+        "rgb": false,
+        "chipset": null,
+        "vramGb": null
+      },
+      "compatibility": "incompatible",
+      "reason": "La generación DDR de la RAM no coincide con la placa.",
+      "compatibilityDetails": {
+        "checked": [
+          "Generación de memoria: placa declarada DDR4, catálogo RAM DDR5."
+        ],
+        "pending": [
+          "Modelo exacto y ficha de placa; formato DIMM/SO-DIMM; capacidad máxima total y por ranura; ranuras libres; CPU/BIOS; ECC y perfiles XMP/QVL."
+        ]
+      },
+      "matching": {
+        "label": "same",
+        "reasons": [
+          "Fabricante, MPN y atributos de variante coinciden"
+        ],
+        "unknownAttributes": [],
+        "source": "rules",
+        "requestId": null
+      },
+      "offers": [
+        {
+          "id": "demo-ddr5-b",
+          "store": "B",
+          "priceUsd": 80,
+          "shippingUsd": 10,
+          "inStock": true,
+          "checkedAt": "2026-01-01T00:00:00.000Z",
+          "url": "https://example.com/armapc-demo/demo-ddr5-b",
+          "source": "fixture:armapc-demo-v1",
+          "simulated": true
+        }
+      ]
+    },
+    {
+      "id": "product-bf766d05f8fb51a340f9",
+      "name": "RAM 32 GB DDR4 2 × 16 GB [SIMULADO]",
+      "category": "ram",
+      "mpn": "DEMO-D4-2X16",
+      "manufacturer": "ArmaPC Demo",
+      "attributes": {
+        "memoryType": "DDR4",
+        "capacityGb": 32,
+        "moduleCount": 2,
+        "moduleGb": 16,
+        "speedMts": 3200,
+        "latency": 16,
+        "formFactor": "UDIMM",
+        "ecc": false,
+        "buffered": false,
+        "voltage": 1.35,
+        "color": "black",
+        "rgb": false,
+        "chipset": null,
+        "vramGb": null
+      },
+      "compatibility": "compatible",
+      "reason": "Compatible únicamente en generación DDR. Las demás comprobaciones quedan pendientes.",
+      "compatibilityDetails": {
+        "checked": [
+          "Generación de memoria: placa declarada DDR4, catálogo RAM DDR4."
+        ],
+        "pending": [
+          "Modelo exacto y ficha de placa; formato DIMM/SO-DIMM; capacidad máxima total y por ranura; ranuras libres; CPU/BIOS; ECC y perfiles XMP/QVL."
+        ]
+      },
+      "matching": {
+        "label": "same",
+        "reasons": [
+          "Fabricante, MPN y atributos de variante coinciden"
+        ],
+        "unknownAttributes": [],
+        "source": "rules",
+        "requestId": null
+      },
+      "offers": [
+        {
+          "id": "demo-kit-a",
+          "store": "A",
+          "priceUsd": 65,
+          "shippingUsd": 12,
+          "inStock": true,
+          "checkedAt": "2026-01-01T00:00:00.000Z",
+          "url": "https://example.com/armapc-demo/demo-kit-a",
+          "source": "fixture:armapc-demo-v1",
+          "simulated": true
+        },
+        {
+          "id": "demo-kit-b",
+          "store": "B",
+          "priceUsd": 60,
+          "shippingUsd": 10,
+          "inStock": true,
+          "checkedAt": "2026-01-01T00:00:00.000Z",
+          "url": "https://example.com/armapc-demo/demo-kit-b",
+          "source": "fixture:armapc-demo-v1",
+          "simulated": true
+        }
+      ]
+    },
+    {
+      "id": "product-223f5b362db3c394443f",
+      "name": "RAM 32 GB DDR4 1 × 32 GB [SIMULADO]",
+      "category": "ram",
+      "mpn": "DEMO-D4-1X32",
+      "manufacturer": "ArmaPC Demo",
+      "attributes": {
+        "memoryType": "DDR4",
+        "capacityGb": 32,
+        "moduleCount": 1,
+        "moduleGb": 32,
+        "speedMts": 3200,
+        "latency": 16,
+        "formFactor": "UDIMM",
+        "ecc": false,
+        "buffered": false,
+        "voltage": 1.35,
+        "color": "black",
+        "rgb": false,
+        "chipset": null,
+        "vramGb": null
+      },
+      "compatibility": "compatible",
+      "reason": "Compatible únicamente en generación DDR. Las demás comprobaciones quedan pendientes.",
+      "compatibilityDetails": {
+        "checked": [
+          "Generación de memoria: placa declarada DDR4, catálogo RAM DDR4."
+        ],
+        "pending": [
+          "Modelo exacto y ficha de placa; formato DIMM/SO-DIMM; capacidad máxima total y por ranura; ranuras libres; CPU/BIOS; ECC y perfiles XMP/QVL."
+        ]
+      },
+      "matching": {
+        "label": "same",
+        "reasons": [
+          "Fabricante, MPN y atributos de variante coinciden"
+        ],
+        "unknownAttributes": [],
+        "source": "rules",
+        "requestId": null
+      },
+      "offers": [
+        {
+          "id": "demo-single-a",
+          "store": "A",
+          "priceUsd": 62,
+          "shippingUsd": 12,
+          "inStock": true,
+          "checkedAt": "2026-01-01T00:00:00.000Z",
+          "url": "https://example.com/armapc-demo/demo-single-a",
+          "source": "fixture:armapc-demo-v1",
+          "simulated": true
+        }
+      ]
+    }
+  ],
+  "intent": {
+    "category": "ram",
+    "capacityGb": 32,
+    "moduleCount": null,
+    "memoryType": null,
+    "city": "Machala",
+    "maxPriceUsd": null,
+    "unsupportedConstraints": []
+  },
+  "extractor": "attributes",
+  "warnings": [],
+  "matchingDecisions": [
+    {
+      "listingIds": [
+        "demo-ddr5-b",
+        "demo-kit-a"
+      ],
+      "label": "different",
+      "source": "rules",
+      "reason": "Diferencia en mpn Diferencia en memoryType Diferencia en speedMts Diferencia en latency Diferencia en voltage",
+      "requestId": null
+    },
+    {
+      "listingIds": [
+        "demo-ddr5-b",
+        "demo-kit-b"
+      ],
+      "label": "different",
+      "source": "rules",
+      "reason": "Diferencia en mpn Diferencia en memoryType Diferencia en speedMts Diferencia en latency Diferencia en voltage",
+      "requestId": null
+    },
+    {
+      "listingIds": [
+        "demo-ddr5-b",
+        "demo-single-a"
+      ],
+      "label": "different",
+      "source": "rules",
+      "reason": "Diferencia en mpn Diferencia en memoryType Diferencia en moduleCount Diferencia en moduleGb Diferencia en speedMts Diferencia en latency Diferencia en voltage",
+      "requestId": null
+    },
+    {
+      "listingIds": [
+        "demo-kit-a",
+        "demo-single-a"
+      ],
+      "label": "different",
+      "source": "rules",
+      "reason": "Diferencia en mpn Diferencia en moduleCount Diferencia en moduleGb",
+      "requestId": null
+    }
+  ]
+}

@@ -1,0 +1,1757 @@
+{
+  "machala|product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 80,
+        "shippingUsd": 10,
+        "totalUsd": 90,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 80,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 60,
+        "shippingUsd": 10,
+        "totalUsd": 70,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 65,
+        "shippingUsd": 12,
+        "totalUsd": 77,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 65,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 60,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 140,
+        "shippingUsd": 10,
+        "totalUsd": 150,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 145,
+        "shippingUsd": 22,
+        "totalUsd": 167,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 145,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 140,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a"
+        ],
+        "subtotalUsd": 62,
+        "shippingUsd": 12,
+        "totalUsd": 74,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a"
+        ],
+        "subtotalUsd": 62,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 142,
+        "shippingUsd": 22,
+        "totalUsd": 164,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 142,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 127,
+        "shippingUsd": 12,
+        "totalUsd": 139,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 122,
+        "shippingUsd": 22,
+        "totalUsd": 144,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 127,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 122,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 202,
+        "shippingUsd": 22,
+        "totalUsd": 224,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 207,
+        "shippingUsd": 22,
+        "totalUsd": 229,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 207,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 202,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-37cc215041b73dea4235": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 300,
+        "shippingUsd": 12,
+        "totalUsd": 312,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 307,
+        "shippingUsd": 10,
+        "totalUsd": 317,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 290,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-37cc215041b73dea4235": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 300,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 307,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 290,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-37cc215041b73dea4235+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 387,
+        "shippingUsd": 10,
+        "totalUsd": 397,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 380,
+        "shippingUsd": 22,
+        "totalUsd": 402,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 370,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-37cc215041b73dea4235+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 380,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 387,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 370,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-37cc215041b73dea4235+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 365,
+        "shippingUsd": 12,
+        "totalUsd": 377,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 367,
+        "shippingUsd": 10,
+        "totalUsd": 377,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 360,
+        "shippingUsd": 22,
+        "totalUsd": 382,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 372,
+        "shippingUsd": 22,
+        "totalUsd": 394,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 355,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 350,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-37cc215041b73dea4235+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 365,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 360,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 372,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 367,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 355,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 350,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-37cc215041b73dea4235+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 447,
+        "shippingUsd": 10,
+        "totalUsd": 457,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 440,
+        "shippingUsd": 22,
+        "totalUsd": 462,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 445,
+        "shippingUsd": 22,
+        "totalUsd": 467,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 452,
+        "shippingUsd": 22,
+        "totalUsd": 474,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 435,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 430,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-37cc215041b73dea4235+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 445,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 440,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 452,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 447,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 435,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 430,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-37cc215041b73dea4235": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 362,
+        "shippingUsd": 12,
+        "totalUsd": 374,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 369,
+        "shippingUsd": 22,
+        "totalUsd": 391,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 352,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-37cc215041b73dea4235": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 362,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 369,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 352,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 442,
+        "shippingUsd": 22,
+        "totalUsd": 464,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 449,
+        "shippingUsd": 22,
+        "totalUsd": 471,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 432,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-71960d978548b141115b": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 442,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 449,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b"
+        ],
+        "subtotalUsd": 432,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 427,
+        "shippingUsd": 12,
+        "totalUsd": 439,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 422,
+        "shippingUsd": 22,
+        "totalUsd": 444,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 429,
+        "shippingUsd": 22,
+        "totalUsd": 451,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 434,
+        "shippingUsd": 22,
+        "totalUsd": 456,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 417,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 412,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 427,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 422,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 434,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 429,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 417,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 412,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "machala|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 502,
+        "shippingUsd": 22,
+        "totalUsd": 524,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 507,
+        "shippingUsd": 22,
+        "totalUsd": 529,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 509,
+        "shippingUsd": 22,
+        "totalUsd": 531,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 514,
+        "shippingUsd": 22,
+        "totalUsd": 536,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 497,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 492,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "otra|product-223f5b362db3c394443f+product-37cc215041b73dea4235+product-71960d978548b141115b+product-bf766d05f8fb51a340f9": {
+    "mode": "demo",
+    "options": [],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 507,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-a",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 502,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 514,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-b",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 509,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-a"
+        ],
+        "subtotalUsd": 497,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-single-a",
+          "demo-gpu-c",
+          "demo-ddr5-b",
+          "demo-kit-b"
+        ],
+        "subtotalUsd": 492,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  },
+  "unknownShipping": {
+    "mode": "demo",
+    "options": [
+      {
+        "offerIds": [
+          "demo-kit-a",
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 365,
+        "shippingUsd": 12,
+        "totalUsd": 377,
+        "shippingComplete": true,
+        "stockComplete": true,
+        "status": "purchasable",
+        "pendingReasons": []
+      }
+    ],
+    "pendingOptions": [
+      {
+        "offerIds": [
+          "demo-kit-a",
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 372,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-kit-a",
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 355,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-kit-b",
+          "demo-gpu-a"
+        ],
+        "subtotalUsd": 360,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-kit-b",
+          "demo-gpu-b"
+        ],
+        "subtotalUsd": 367,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": true,
+        "status": "pending",
+        "pendingReasons": [
+          "shipping"
+        ]
+      },
+      {
+        "offerIds": [
+          "demo-kit-b",
+          "demo-gpu-c"
+        ],
+        "subtotalUsd": 350,
+        "shippingUsd": null,
+        "totalUsd": null,
+        "shippingComplete": false,
+        "stockComplete": false,
+        "status": "pending",
+        "pendingReasons": [
+          "stock",
+          "shipping"
+        ]
+      }
+    ],
+    "warnings": [],
+    "pricingScope": "Precios publicados más envío confirmado. No incluye cargos de checkout no publicados."
+  }
+}
